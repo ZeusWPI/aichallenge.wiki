@@ -15,6 +15,9 @@ ongoing battles to top it all off.
  - [Current edition](https://github.com/ZeusWPI/aichallenge/blob/master/README.md)
  - [Edition 0 (2015-2016)](https://github.com/ZeusWPI/aichallenge/wiki/Edition-1#rules)
 
+## Design philosophy
+ - Less is more: Don't play alot of games, but make the games you play count.
+
 ## Ideas
 Since we aim to create different rulesets every edition, we might want to keep track of ideas for future expensions.
 Think big, but mostly think fun (and somewhat doable to implement).
