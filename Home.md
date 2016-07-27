@@ -16,7 +16,7 @@ ongoing battles to top it all off.
  - [Edition 0 (2015-2016)](https://github.com/ZeusWPI/aichallenge/wiki/Edition-1#rules)
 
 ## Design philosophy
- - Less is more: Don't play alot of games, but make the games you play count.
+ - Less is more: Don't play lots of games, but make the games you play count.
 
 ## Ideas
 Since we aim to create different rulesets every edition, we might want to keep track of ideas for future expensions.
