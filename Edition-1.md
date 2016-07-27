@@ -20,11 +20,15 @@ Special thanks to [@iasoon](https://github.com/iasoon), [@NoctuaNivalis](https:/
 
 Further more, we started this project as AIChallenge, but that was boring. From early on we adopted Badass Battle Bots, because it's cool. However... HOWEVER! The official [Battle Bots, Inc](https://en.wikipedia.org/wiki/BattleBots) didn't like that too much, and send us a Copyright Notice; they also physically mailed us one, which can be seen hanging in the Zeus Kelder. Due to these, euhm, legal issues, we changed to Badass Bottle Bats, which is even cooler!
 
+Winner: [Ignace Vanlanduyt](https://www.facebook.com/ignace.vanlanduyt?fref=ts)
+Honorable second place: [Emiel De Spiegeleer](https://www.facebook.com/emiel.despiegeleer?fref=ts)
+
 See you next year. 
 
 ## Files
  - [Screenshot](https://github.com/ZeusWPI/aichallenge/blob/2cb7311430c68021b9c260fbcd6acd891f8c198f/battlebots/web/static/visualiser_scrot.png)
  - [Presentation](https://docs.google.com/presentation/d/1Y3DMxwDXzszvYDkskC_Oc7U0f_HSdA7zRcnfjHp4ypI/edit?usp=sharing)
+ - [Archives](https://github.com/ZeusWPI/aichallenge/tree/master/battlebots/events/2015_2016)
 
 ## Rules
 
