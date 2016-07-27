@@ -11,9 +11,9 @@ of their respective scores and skill levels. It also provides a battlefield to
 fight on and a nice visualization to clearly demonstrate the intrigues of the
 ongoing battles to top it all off.
 
-## Rules
- - Current rules
- - Rules edition 1 (2015-2016)
+## Editions
+ - [Current edition](https://github.com/ZeusWPI/aichallenge/blob/master/README.md)
+ - [Edition 0 (2015-2016)](https://github.com/ZeusWPI/aichallenge/wiki/Edition-1#rules)
 
 ## Ideas
 Since we aim to create different rulesets every edition, we might want to keep track of ideas for future expensions.
