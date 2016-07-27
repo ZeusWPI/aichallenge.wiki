@@ -17,6 +17,7 @@ ongoing battles to top it all off.
 
 ## Design philosophy
  - Less is more: Don't play lots of games, but make the games you play count.
+ - Connections: Let players connect with the game and their bot, let them be emotionally involved.
 
 ## Ideas
 Since we aim to create different rulesets every edition, we might want to keep track of ideas for future expensions.
