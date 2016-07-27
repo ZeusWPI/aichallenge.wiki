@@ -10,7 +10,7 @@ Possible bonuses include
  - Only aesthetics
  - ... (other parameter tweaks, etc.)
 
-Regions could be named (relevant to this (https://github.com/ZeusWPI/aichallenge/wiki/Names)) for increased cool.
+Regions could be named (relevant to [this](https://github.com/ZeusWPI/aichallenge/wiki/Names)) for increased cool.
 
 ## Why
 Creating more incentive to focus on specific forts, this expansion would provide great opportunity to strategically diversify bots, and thus raising the maximum level of complexity and strategy, and in correspondance making BBB more fun and intersting. All without rasing the skill floor.
