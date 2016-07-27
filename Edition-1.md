@@ -11,6 +11,17 @@
  - [Generating test files](#how-to-generate-test-files)
  - [Disclaimer](#disclaimer)
 
+## Noteworthy
+
+Oh baby we got liftoff! This first edition has cost us blood, sweat and tears, but it was worth it. Altough our finale only had 4 participants, we had great fun. And we had on overall 15 different active participants, which is nice.
+We now have a decent framework to expand on, allowing for even greater editions the following years.
+
+Special thanks to [@iasoon](https://github.com/iasoon), [@NoctuaNivalis](https://github.com/NoctuaNivalis), [@Procrat](https://github.com/Procrat), [@Silox](https://github.com/Silox), [@R13n](https://github.com/R13N) and myself ([@wschella](https://github.com/wschella)) for starting this motherf*cker up.
+
+Further more, we started this project as AIChallenge, but that was boring. From early on we adopted Badass Battle Bots, because it's cool. However... HOWEVER! The official [Battle Bots, Inc](https://en.wikipedia.org/wiki/BattleBots) didn't like that too much, and send us a Copyright Notice; they also physically mailed us one, which can be seen hanging in the Zeus Kelder. Due to these, euhm, legal issues, we changed to Badass Bottle Bats, which is even cooler!
+
+See you next year. 
+
 ## Files
  - [Screenshot](https://github.com/ZeusWPI/aichallenge/blob/2cb7311430c68021b9c260fbcd6acd891f8c198f/battlebots/web/static/visualiser_scrot.png)
  - [Presentation](https://docs.google.com/presentation/d/1Y3DMxwDXzszvYDkskC_Oc7U0f_HSdA7zRcnfjHp4ypI/edit?usp=sharing)
