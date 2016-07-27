@@ -2,7 +2,7 @@
 
 ## Rules
  - Current rules
- - Rules edition 1 2015-2016
+ - Rules edition 1 (2015-2016)
 
 ## Ideas
 Since we aim to create different rulesets every edition, we might want to keep track of ideas for future expensions.
