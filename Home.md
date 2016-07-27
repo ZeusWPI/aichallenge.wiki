@@ -22,9 +22,10 @@ ongoing battles to top it all off.
 ## Ideas
 Since we aim to create different rulesets every edition, we might want to keep track of ideas for future expensions.
 Think big, but mostly think fun (and somewhat doable to implement).
- - Regions
- - Fort defense
- - Variabel troup generation
- - Different troup types
- - Temporary unavailable routes
- - Showing fort/route/troup names
+ - [Regions](https://github.com/ZeusWPI/aichallenge/wiki/Regions)
+ - [Fort Defense](https://github.com/ZeusWPI/aichallenge/wiki/Fort-Defense)
+ - [Variabel Troup Generation](https://github.com/ZeusWPI/aichallenge/wiki/Variabel-Troup-Generation)
+ - [Troup Types](https://github.com/ZeusWPI/aichallenge/wiki/Troup-Types)
+ - [Temporary Unavailable Routes](https://github.com/ZeusWPI/aichallenge/wiki/Temporary-Unavailable-Roads)
+ - [Names](https://github.com/ZeusWPI/aichallenge/wiki/Names)
+ - [Notifications](https://github.com/ZeusWPI/aichallenge/wiki/Notifications)
