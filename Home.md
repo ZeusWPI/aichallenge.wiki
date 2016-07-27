@@ -29,3 +29,4 @@ Think big, but mostly think fun (and somewhat doable to implement).
  - [Temporary Unavailable Routes](https://github.com/ZeusWPI/aichallenge/wiki/Temporary-Unavailable-Roads)
  - [Names](https://github.com/ZeusWPI/aichallenge/wiki/Names)
  - [Notifications](https://github.com/ZeusWPI/aichallenge/wiki/Notifications)
+ - [Variabel Movement Speed](https://github.com/ZeusWPI/aichallenge/wiki/Variabel-Movement-Speed)
