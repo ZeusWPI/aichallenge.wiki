@@ -1,4 +1,4 @@
-# Edition 1: Badass Battle Bots is Bourn
+# Edition 0: Badass Battle Bots is Bourn
 
 ## Index
  - [Files](#files)
