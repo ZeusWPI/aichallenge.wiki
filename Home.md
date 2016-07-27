@@ -23,3 +23,4 @@ Think big, but mostly think fun (and somewhat doable to implement).
  - Variabel troup generation
  - Different troup types
  - Temporary unavailable routes
+ - Showing fort/route/troup names
