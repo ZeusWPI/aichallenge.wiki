@@ -1,0 +1,1 @@
+# Idea: Variabel Troup Generation
