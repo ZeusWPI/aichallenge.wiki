@@ -14,7 +14,7 @@
 ## Noteworthy
 
 Oh baby we got liftoff! This first edition has cost us blood, sweat and tears, but it was worth it. Altough our finale only had 4 participants, we had great fun. And we had on overall 15 different active participants, which is nice.
-We now have a decent framework to expand on, allowing for even greater editions the following years.
+We now have a decent platform to expand on, allowing for even greater editions the following years.
 
 Special thanks to [@iasoon](https://github.com/iasoon), [@NoctuaNivalis](https://github.com/NoctuaNivalis), [@Procrat](https://github.com/Procrat), [@Silox](https://github.com/Silox), [@R13n](https://github.com/R13N) and myself ([@wschella](https://github.com/wschella)) for starting this motherf*cker up.
 
@@ -23,7 +23,14 @@ Further more, we started this project as AIChallenge, but that was boring. From 
 Winner: [Ignace Vanlanduyt](https://www.facebook.com/ignace.vanlanduyt?fref=ts)
 Honorable second place: [Emiel De Spiegeleer](https://www.facebook.com/emiel.despiegeleer?fref=ts)
 
-See you next year. 
+See you next year.
+
+## Event issues
+ - The platform was not ready when we made the event public, this seemed to discourage a lot of (inexperienced) users, as the only communication platform at the start was GitHub, which can be quite overwhelming.
+
+ - Altough we had awesome posters, we did not promote the event in classes.
+
+ - Manually running matches for the finale event was a hassle and broke everything in the begining. Test more. (hint: add some easy to use tools)
 
 ## Files
  - [Screenshot](https://github.com/ZeusWPI/aichallenge/blob/2cb7311430c68021b9c260fbcd6acd891f8c198f/battlebots/web/static/visualiser_scrot.png)
