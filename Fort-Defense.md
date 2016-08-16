@@ -8,7 +8,7 @@ This could manifest in either:
  * A procentual combat modifier, thematically as an defenders advantage
  * A static reduction in advancing troups, thematically as fort armour
 
-The effective bonus could be computed on basis of contextual variables(incoming roads, minimum distance to next fort, ...), completely random, or a combination of both.
+The effective bonus could be computed based on contextual variables(incoming roads, minimum distance to next fort, ...), completely random, or a combination of both.
 
 ## Why
 
