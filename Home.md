@@ -30,3 +30,4 @@ Think big, but mostly think fun (and somewhat doable to implement).
  - [Names](https://github.com/ZeusWPI/aichallenge/wiki/Names)
  - [Notifications](https://github.com/ZeusWPI/aichallenge/wiki/Notifications)
  - [Variabel Movement Speed](https://github.com/ZeusWPI/aichallenge/wiki/Variabel-Movement-Speed)
+ - [Large Army Bonus](https://github.com/ZeusWPI/aichallenge/wiki/Large-Army-Bonus)
